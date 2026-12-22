@@ -57,6 +57,15 @@ class SceneDelegate: UIResponder,
         self.window = sceneCoordinator.window
         sceneCoordinator.start()
         handle(connectionOptions: connectionOptions)
+        // Muse shell: show the account list on cold launch.
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { [weak self] in
+            guard let self, !WebAppPresenter.shared.isShowing,
+                  let root = self.window?.rootViewController,
+                  root.presentedViewController == nil else { return }
+            let list = UINavigationController(rootViewController: MuseAccountListViewController())
+            list.modalPresentationStyle = .fullScreen
+            root.present(list, animated: false)
+        }
         if !sessionManager.launchSessionProvider.openedFromExternalSource {
             shareTelemetry.cancelOpenURLTimeRecord()
         }
