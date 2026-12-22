@@ -2513,6 +2513,7 @@
 		D1D8EDC781FE60EB41D2C0FA /* WebAppMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFB9DD81DCD1309A4F444407 /* WebAppMetadata.swift */; };
 		91AC51391E1942345F890D9C /* WebAppPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56DB507D0D76C2BD886B36C0 /* WebAppPresenter.swift */; };
 		81323D8B572FF0E19C207187 /* WebAppViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDEB2E0F7FF562967388F969 /* WebAppViewController.swift */; };
+		A1B2C3D4E5F60718293A4B5C /* MuseAccounts.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A4B5D /* MuseAccounts.swift */; };
 		2A8670AC7F635C7CFEF8BF22 /* GeckoRuntimePreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = E374153533A66ABAB4D913B2 /* GeckoRuntimePreferences.swift */; };
 		4468845C6EE664F8CA04A8B4 /* GeckoExternalApps.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A9B260FC6E1246566DDFF87 /* GeckoExternalApps.swift */; };
 		4F0B8CA5FD10C57A8FE5759F /* FireGeckoLinkSetting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A4BF00C81179CD99F78192F /* FireGeckoLinkSetting.swift */; };
@@ -12794,6 +12795,7 @@
 		EFB9DD81DCD1309A4F444407 /* WebAppMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WebAppMetadata.swift"; path = "../GeckoEngine/WebApps/WebAppMetadata.swift"; sourceTree = SOURCE_ROOT; };
 		56DB507D0D76C2BD886B36C0 /* WebAppPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WebAppPresenter.swift"; path = "../GeckoEngine/WebApps/WebAppPresenter.swift"; sourceTree = SOURCE_ROOT; };
 		EDEB2E0F7FF562967388F969 /* WebAppViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WebAppViewController.swift"; path = "../GeckoEngine/WebApps/WebAppViewController.swift"; sourceTree = SOURCE_ROOT; };
+		A1B2C3D4E5F60718293A4B5D /* MuseAccounts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MuseAccounts.swift"; path = "../GeckoEngine/WebApps/MuseAccounts.swift"; sourceTree = SOURCE_ROOT; };
 		E374153533A66ABAB4D913B2 /* GeckoRuntimePreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GeckoRuntimePreferences.swift"; path = "../GeckoEngine/GeckoRuntimePreferences.swift"; sourceTree = SOURCE_ROOT; };
 		7A9B260FC6E1246566DDFF87 /* GeckoExternalApps.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GeckoExternalApps.swift"; path = "../GeckoEngine/GeckoExternalApps.swift"; sourceTree = SOURCE_ROOT; };
 		6A4BF00C81179CD99F78192F /* FireGeckoLinkSetting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "FireGeckoLinkSetting.swift"; path = "../GeckoEngine/FireGeckoLinkSetting.swift"; sourceTree = SOURCE_ROOT; };
@@ -18465,6 +18467,7 @@
 				EFB9DD81DCD1309A4F444407 /* WebAppMetadata.swift */,
 				56DB507D0D76C2BD886B36C0 /* WebAppPresenter.swift */,
 				EDEB2E0F7FF562967388F969 /* WebAppViewController.swift */,
+				A1B2C3D4E5F60718293A4B5D /* MuseAccounts.swift */,
 				E374153533A66ABAB4D913B2 /* GeckoRuntimePreferences.swift */,
 				7A9B260FC6E1246566DDFF87 /* GeckoExternalApps.swift */,
 				6A4BF00C81179CD99F78192F /* FireGeckoLinkSetting.swift */,
@@ -21559,6 +21562,7 @@
 				D1D8EDC781FE60EB41D2C0FA /* WebAppMetadata.swift in Sources */,
 				91AC51391E1942345F890D9C /* WebAppPresenter.swift in Sources */,
 				81323D8B572FF0E19C207187 /* WebAppViewController.swift in Sources */,
+				A1B2C3D4E5F60718293A4B5C /* MuseAccounts.swift in Sources */,
 				2A8670AC7F635C7CFEF8BF22 /* GeckoRuntimePreferences.swift in Sources */,
 				4468845C6EE664F8CA04A8B4 /* GeckoExternalApps.swift in Sources */,
 				4F0B8CA5FD10C57A8FE5759F /* FireGeckoLinkSetting.swift in Sources */,
