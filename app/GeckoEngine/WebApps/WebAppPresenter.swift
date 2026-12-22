@@ -84,6 +84,12 @@ final class WebAppPresenter {
         }
     }
 
+    /// Muse accounts: one live account at a time (proxy prefs are global).
+    func showAccount(_ app: WebApp, in scene: UIWindowScene) {
+        controllers = controllers.filter { $0.key == app.id }
+        show(app, in: scene)
+    }
+
     private func show(_ app: WebApp, in scene: UIWindowScene) {
         let controller = controllers[app.id] ?? WebAppViewController(app: app)
         controllers[app.id] = controller
